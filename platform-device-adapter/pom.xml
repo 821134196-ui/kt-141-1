@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.gov.queue</groupId>
+        <artifactId>government-queue-platform</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>platform-device-adapter</artifactId>
+    <name>Platform Device Adapter</name>
+    <description>设备适配模块：取号机/评价器/显示屏接口占位、语音播报文本生成</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.gov.queue</groupId>
+            <artifactId>platform-statistics</artifactId>
+        </dependency>
+    </dependencies>
+</project>
